@@ -456,7 +456,7 @@ https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8
 ############################################################################ 
 
 #EXTINF:-1 tvg-id="Space.br" tvg-name="SPACE HD" tvg-logo="https://imgur.com/RxETCgZ.png" group-title="Canais | FILMES E SERIES",SPACE HD
-
+http://179.0.44.23:22080/SPACE/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TNT.br" tvg-name="TNT HD" tvg-logo="https://imgur.com/kA3ov0x.png" group-title="Canais | FILMES E SERIES",TNT HD
 https://net11.sattvgo.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
