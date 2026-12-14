@@ -2585,6 +2585,9 @@ https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8
 # RÁDIOS
 ############################################################################
 
+#EXTINF:-1 tvg-logo="" group-title="RÁDIO 📻",Rádio Clube FM
+https://8282.brasilstream.com.br/stream
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Tf0GI38.png" group-title="RÁDIO 📻",Rádio Disney Br
 https://24443.live.streamtheworld.com/DISNEY_BRA_SP.mp3?dist=web-radiodisney-disneylatino
 
