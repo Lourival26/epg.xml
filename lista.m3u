@@ -328,17 +328,11 @@ https://video01.logicahost.com.br/tvideonews/tvideonews/chunklist.m3u8?a=1
 # Canais | INFANTIL 
 ############################################################################ 
 
-#EXTINF:-1 tvg-id="AdultSwim.br" tvg-name="AdultSwim" tvg-logo="https://i.imgur.com/Ff4bi4Z.jpeg" group-title="Canais | INFANTIL",AdultSwim HD
-http://168.197.104.22/ADULT_SWIM/index.m3u8
-
 #EXTINF:-1 tvg-id="DUMDUM.br" tvg-name=" DUMDUM" tvg-logo=" " group-title="Canais | INFANTIL",DUMDUM HD
-http://45.162.64.114/ZOOMOO_KIDS/index.m3u8
+https://live.lixe.net/hls/g5/Dum%20dum%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="Avatar: A lenda de Aang.br " tvg-name="Avatar: A lenda de Aang " tvg-logo="https://i.imgur.com/fbgXyO0.jpeg" group-title="Canais | INFANTIL", Avatar: A lenda de Aang HD
 https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
-
-#EXTINF:-1 tvg-id=" Boxkids.br" tvg-name="Boxkids HD" tvg-logo="https://i.imgur.com/kA30mUM.png" group-title="Canais | INFANTIL", Boxkids HD
-http://170.83.49.66:8083/BOXKIDSHD/index.m3u8
 
 #EXTINF:-1 tvg-id="LucasTV" tvg-name="LucasTV HD" tvg-logo="https://i.imgur.com/5MRSGrZ.png" group-title="Canais | INFANTIL",Lucas TV HD
 https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
@@ -350,7 +344,7 @@ https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LeoELully.br" tvg-name="Léo e Lully HD" tvg-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Canais | INFANTIL",Léo e Lully HD
-https://cdn-3.nxplay.com.br/LEO_E_LULLY/tracks-v1a1/mono.m3u8
+https://grupoa.satlabscloud.com.br/LEO_E_LULLY/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 #EXTINF:-1 tvg-id="Popeye.br" tvg-name="Popeye HD" tvg-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Canais | INFANTIL",Popeye HD
 https://jmp2.uk/plu-677d93f37bffa600080795e7.m3u8
@@ -362,7 +356,7 @@ https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
 https://tg-tg-br-samsung.otteravision.com/tg/tg_br_h265/tg_br_h265.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.br" tvg-name="DISCOVERY KIDS HD" tvg-logo="https://i.imgur.com/WxKCkhL.png" group-title="Canais | INFANTIL",DISCOVERY KIDS HD
-http://45.235.0.78/Discovery_Kids/tracks-v1a1/mono.m3u8
+https://live.lixe.net/hls/g6/DISCOVERY%20KIDS%20HD%2B%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="KuriakosKids" tvg-name="Kuriakos Kids" tvg-logo="https://i.imgur.com/qSC5fSZ.png" group-title="Canais | INFANTIL",Kuriakos Kids
 https://w2.manasat.com/kkids/smil:kkids.smil/chunklist_w1802559901_b3048000_sleng.m3u8
@@ -371,13 +365,13 @@ https://w2.manasat.com/kkids/smil:kkids.smil/chunklist_w1802559901_b3048000_slen
 https://d1si3n1st4nkgb.cloudfront.net/10000/88876021/hls/master.m3u8?ads.xumo_channelId=88876021
 
 #EXTINF:-1 tvg-id="Gloobinho.br" tvg-name="GLOOBINHO HD" tvg-logo="https://i.imgur.com/sRw3v0a.png" group-title="Canais | INFANTIL",GLOOBINHO HD
+https://live.lixe.net/hls/g2/GLOOBINHO%20TV/index.m3u8
 
-
-#EXTINF:-1 tvg-id="Gloob.br" tvg-name="GLOOB FHD" tvg-logo="https://i.imgur.com/qgyrEps.png" group-title="Canais | INFANTIL",GLOOB FHD
-http://79.127.243.211:14436/
+#EXTINF:-1 tvg-id="Gloob.br" tvg-name="GLOOB FHD" tvg-logo="https://i.imgur.com/qgyrEps.png" group-title="Canais | INFANTIL",GLOOB HD
+https://live.lixe.net/hls/g4/GLOOB%20HD%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV RA TIM BUM HD" tvg-logo="https://i.imgur.com/dO4krB3.png" group-title="Canais | INFANTIL",TV RA TIM BUM HD
-https://gerenciar.vivatele.com:443/viva_padrao/viva2384/15
+https://eitvplay.appmembers.com.br/event47/tracks-v1a1/mono.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 
 #EXTINF:-1 tvg-id="TVGallo" tvg-name="TV Gallo" tvg-logo="https://i.imgur.com/05E0q6L.png" group-title="Canais | INFANTIL",TV Gallo
 https://5c483b9d1019c.streamlock.net/8202/8202/playlist-480p.m3u8
@@ -392,7 +386,7 @@ http://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 http://45.162.64.114/CARTOON_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="CartoonNetwork.br" tvg-name="Cartoon Network HD" tvg-logo="https://imgur.com/dlTmblr.png" group-title="Canais | INFANTIL",Cartoon Network HD
-http://s2.micineovs.com/CARTOONNETWORK/index.m3u8?token=16FOTt9Ae2m8
+https://live.lixe.net/hls/g4/CN%20Cartoon%20HD%2B%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="RetroCartoon" tvg-name="Retro Cartoon" tvg-logo="https://assets-iptv2022.cdnvideo.ru/static/channel/14295/logo_256_1684138541.png" group-title="Canais | INFANTIL",Retro Cartoon 
 https://stmv1.video.brstream.com.br/retrotv/retrotv/playlist.m3u8
@@ -475,7 +469,7 @@ http://79.127.238.228:14647/
 #EXTINF:-1 tvg-id="AandE.br" tvg-name=" A&E" tvg-logo="https://imgur.com/EYAmbe4.png" group-title="Canais | FILMES E SERIES",A&E HD
 http://170.83.16.50/AeE/index.m3u8
 
-#EXTINF:-1 tvg-id="AandE.br" tvg-name=" A&E" tvg-logo="https://imgur.com/EYAmbe4.png" group-title="Canais | FILMES E SERIES",A&E HD
+#EXTINF:-1 tvg-id="AandE.br" tvg-name=" A&E" tvg-logo="https://imgur.com/EYAmbe4.png" group-title="Canais | FILMES E SERIES",A&E HD²
 http://79.127.238.228:14551/
 
 #EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" tvg-logo="https://imgur.com/IaxysZJ.png" group-title="Canais | FILMES E SERIES",AXN HD
@@ -573,6 +567,28 @@ https://amogonetworx-grjngo-1-eu.plex.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HTO.br" tvg-name="HTO" tvg-logo="https://i.imgur.com/MlqzBTU.jpeg" group-title="Canais | FILMES E SERIES",HTO HD
 https://cdn-5.nxplay.com.br/HTO_FILMES/tracks-v1a1/mono.m3u8
+
+############################################################################ 
+# Canais | FILMES 24H
+############################################################################ 
+
+#EXTINF:-1 tvg-id="24H Velozes e Furiosos Ao Vivo" tvg-name="24H Velozes e Furiosos Ao Vivo" tvg-logo="https://i.imgur.com/OPq4oeo.png" group-title="Canais | FILMES",24H Velozes e Furiosos Ao Vivo
+https://live.lixe.net/hls/g1/The%20Fast%20and%20the%20Furious%20TV/index.m3u8
+
+#EXTINF:-1 tvg-id="24H Harry Potter Ao Vivo" tvg-name="24H Harry Potter Ao Vivo" tvg-logo="https://i.imgur.com/Zq8EfGx.png" group-title="Canais | FILMES",24H Harry Potter Ao Vivo
+https://live.lixe.net/hls/g2/Harry%20Potter%20TV/index.m3u8
+
+#EXTINF:-1 tvg-id="24H Vikings Ao Vivo" tvg-name="24H Vikings Ao Vivo" tvg-logo="https://i.imgur.com/k8SEqkd.png" group-title="Canais | FILMES",24H Vikings Ao Vivo
+https://live.lixe.net/hls/g5/Vikings%20TV/index.m3u8
+
+#EXTINF:-1 tvg-id="24H Vencedores do Oscar Ao Vivo" tvg-name="24H Vencedores do Oscar Ao Vivo" tvg-logo="https://i.imgur.com/4obrTmK.png" group-title="Canais | FILMES",24H Vencedores do Oscar Ao Vivo
+https://live.lixe.net/hls/g6/WINNERS%20OF%20OSCAR%20TV/index.m3u8
+
+#EXTINF:-1 tvg-id="24H Top Movies 2025 Ao Vivo" tvg-name="24H Top Movies 2025 Ao Vivo" tvg-logo="https://i.imgur.com/2LI5xRB.png" group-title="Canais | FILMES",24H Top Movies 2025 Ao Vivo
+https://live.lixe.net/hls/g3/TOP%20MOVIES%202025%20TV/index.m3u8
+
+#EXTINF:-1 tvg-id="24H Game of Thrones Ao Vivo" tvg-name="24H Game of Thrones Ao Vivo" tvg-logo="https://i.imgur.com/gpzlfNj.png" group-title="Canais | FILMES",24H Game of Thrones Ao Vivo
+https://live.lixe.net/hls/g4/Game%20of%20Thrones%20TV/index.m3u8
 
 ############################################################################ 
 # Canais | RUNTIME 
@@ -744,6 +760,15 @@ https://amg01822-amc-amg01822c1-lg-br-8375.playouts.now.amagi.tv/playlist/amg018
 # Canais | ANIMES
 ############################################################################ 
 
+#EXTINF:-1 tvg-id="24H Dragon Ball Ao Vivo " tvg-name="24H Dragon Ball Ao Vivo" tvg-logo="https://i.imgur.com/PaKguAR.png" group-title="Canais | ANIMES",24H Dragon Ball Ao Vivo
+https://live.lixe.net/hls/g5/Dragon%20Ball%20TV/index.m3u8
+
+#EXTINF:-1 tvg-id="24H Dragon Ball Super Ao Vivo" tvg-name="24H Dragon Ball Super Ao Vivo" tvg-logo="https://i.imgur.com/TfWne41.png" group-title="Canais | ANIMES",24H Dragon Ball Super Ao Vivo
+https://live.lixe.net/hls/g1/Dragon%20Ball%20Super%20TV/index.m3u8
+
+#EXTINF:-1 tvg-id="24H Dragon Ball Z Ao Vivo" tvg-name="24H Dragon Ball Z Ao Vivo" tvg-logo="https://i.imgur.com/WXehIf7.png" group-title="Canais | ANIMES",24H Dragon Ball Z Ao Vivo
+https://live.lixe.net/hls/g5/Dragon%20Ball%20Z%20TV/index.m3u8
+
 #EXTINF:-1 tvg-id="Naruto" tvg-name="Naruto" tvg-logo="https://images.pluto.tv/channels/5f6df5a173d7340007c559f7/colorLogoPNG.png" group-title="Canais | ANIMES",Naruto
 https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
 
@@ -880,25 +905,22 @@ https://grupoa.satlabscloud.com.br/ESPN6/index.m3u8?token=RGnYBgq1dxRk5Eur690t0m
 ############################################################################ 
 
 #EXTINF:-1 tvg-id="PremiereClubes.br" tvg-name="Premiere Clubes HD" tvg-logo="https://i.imgur.com/T6VmjYB.png" group-title="Canais | PREMIERE",Premiere Clubes HD
-
-
-#EXTINF:-1 tvg-id="PremiereClubes.br" tvg-name="Premiere Clubes HD" tvg-logo="https://i.imgur.com/T6VmjYB.png" group-title="Canais | PREMIERE",Premiere Clubes FHD
-https://manotv.s.gy/Pr01/index.m3u8
+https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20HD%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="Premiere2.br" tvg-name="Premiere 2 HD" tvg-logo="https://i.imgur.com/vdKC1eu.png" group-title="Canais | PREMIERE",Premiere 2 HD
-https://manotv.s.gy/Pr2/index.m3u8
+https://live.lixe.net/hls/g3/PREMIERE%202%20HD%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="Premiere3.br" tvg-name="Premiere 3 HD" tvg-logo="https://i.imgur.com/n5KKEiL.png" group-title="Canais | PREMIERE",Premiere 3 HD
-https://manotv.s.gy/Pr3/index.m3u8
+https://live.lixe.net/hls/g3/PREMIERE%203%20HD%2B%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="Premiere4.br" tvg-name="Premiere 4 HD" tvg-logo="https://i.imgur.com/qVVCNKG.png" group-title="Canais | PREMIERE",Premiere 4 HD 
-https://manotv.s.gy/Pr4/index.m3u8
+https://live.lixe.net/hls/g3/PREMIERE%204%20HD%2B%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="Premiere5.br" tvg-name="Premiere 5 HD" tvg-logo="https://i.imgur.com/4CAJWni.png" group-title="Canais | PREMIERE",Premiere 5 HD
-https://manotv.s.gy/Pr5/index.m3u8
+https://live.lixe.net/hls/g2/PREMIERE%205%20HD%2B%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="Premiere6.br" tvg-name="Premiere 6 HD" tvg-logo="https://i.imgur.com/XqTjkAw.png" group-title="Canais | PREMIERE",Premiere 6 HD
-
+https://live.lixe.net/hls/g3/PREMIERE%206%20HD%20TV/index.m3u8
 
 ############################################################################ 
 # Canais | VARIEDADES
