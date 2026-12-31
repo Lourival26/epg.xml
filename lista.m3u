@@ -569,25 +569,25 @@ https://amogonetworx-grjngo-1-eu.plex.wurl.tv/playlist.m3u8
 https://cdn-5.nxplay.com.br/HTO_FILMES/tracks-v1a1/mono.m3u8
 
 ############################################################################ 
-# Canais | FILMES 24H
+# Canais | FILME 24H
 ############################################################################ 
 
-#EXTINF:-1 tvg-id="24H Velozes e Furiosos Ao Vivo" tvg-name="24H Velozes e Furiosos Ao Vivo" tvg-logo="https://i.imgur.com/OPq4oeo.png" group-title="Canais | FILMES",24H Velozes e Furiosos Ao Vivo
+#EXTINF:-1 tvg-id="24H Velozes e Furiosos Ao Vivo" tvg-name="24H Velozes e Furiosos Ao Vivo" tvg-logo="https://i.imgur.com/OPq4oeo.png" group-title="Canais | FILME",24H Velozes e Furiosos Ao Vivo
 https://live.lixe.net/hls/g1/The%20Fast%20and%20the%20Furious%20TV/index.m3u8
 
-#EXTINF:-1 tvg-id="24H Harry Potter Ao Vivo" tvg-name="24H Harry Potter Ao Vivo" tvg-logo="https://i.imgur.com/Zq8EfGx.png" group-title="Canais | FILMES",24H Harry Potter Ao Vivo
+#EXTINF:-1 tvg-id="24H Harry Potter Ao Vivo" tvg-name="24H Harry Potter Ao Vivo" tvg-logo="https://i.imgur.com/Zq8EfGx.png" group-title="Canais | FILME",24H Harry Potter Ao Vivo
 https://live.lixe.net/hls/g2/Harry%20Potter%20TV/index.m3u8
 
-#EXTINF:-1 tvg-id="24H Vikings Ao Vivo" tvg-name="24H Vikings Ao Vivo" tvg-logo="https://i.imgur.com/k8SEqkd.png" group-title="Canais | FILMES",24H Vikings Ao Vivo
+#EXTINF:-1 tvg-id="24H Vikings Ao Vivo" tvg-name="24H Vikings Ao Vivo" tvg-logo="https://i.imgur.com/k8SEqkd.png" group-title="Canais | FILME",24H Vikings Ao Vivo
 https://live.lixe.net/hls/g5/Vikings%20TV/index.m3u8
 
-#EXTINF:-1 tvg-id="24H Vencedores do Oscar Ao Vivo" tvg-name="24H Vencedores do Oscar Ao Vivo" tvg-logo="https://i.imgur.com/4obrTmK.png" group-title="Canais | FILMES",24H Vencedores do Oscar Ao Vivo
+#EXTINF:-1 tvg-id="24H Vencedores do Oscar Ao Vivo" tvg-name="24H Vencedores do Oscar Ao Vivo" tvg-logo="https://i.imgur.com/4obrTmK.png" group-title="Canais | FILME",24H Vencedores do Oscar Ao Vivo
 https://live.lixe.net/hls/g6/WINNERS%20OF%20OSCAR%20TV/index.m3u8
 
-#EXTINF:-1 tvg-id="24H Top Movies 2025 Ao Vivo" tvg-name="24H Top Movies 2025 Ao Vivo" tvg-logo="https://i.imgur.com/2LI5xRB.png" group-title="Canais | FILMES",24H Top Movies 2025 Ao Vivo
+#EXTINF:-1 tvg-id="24H Top Movies 2025 Ao Vivo" tvg-name="24H Top Movies 2025 Ao Vivo" tvg-logo="https://i.imgur.com/2LI5xRB.png" group-title="Canais | FILME",24H Top Movies 2025 Ao Vivo
 https://live.lixe.net/hls/g3/TOP%20MOVIES%202025%20TV/index.m3u8
 
-#EXTINF:-1 tvg-id="24H Game of Thrones Ao Vivo" tvg-name="24H Game of Thrones Ao Vivo" tvg-logo="https://i.imgur.com/gpzlfNj.png" group-title="Canais | FILMES",24H Game of Thrones Ao Vivo
+#EXTINF:-1 tvg-id="24H Game of Thrones Ao Vivo" tvg-name="24H Game of Thrones Ao Vivo" tvg-logo="https://i.imgur.com/gpzlfNj.png" group-title="Canais | FILME",24H Game of Thrones Ao Vivo
 https://live.lixe.net/hls/g4/Game%20of%20Thrones%20TV/index.m3u8
 
 ############################################################################ 
