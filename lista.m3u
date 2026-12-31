@@ -478,8 +478,8 @@ http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 tvg-id="Lifetime.br" tvg-name="Lifetime HD" tvg-logo="https://i.imgur.com/lAPINbh.png" group-title="Canais | FILMES E SERIES",Lifetime HD
 https://live.lixe.net/hls/g3/LIFE%20TIME%20TV/index.m3u8
 
-#EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="Telecine Action" tvg-logo="https://imgur.com/faV3eZx.png" group-title="Canais | FILMES E SERIES",Telecine Action FHD
-http://46.151.196.223:14326/
+#EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="Telecine Action" tvg-logo="https://imgur.com/faV3eZx.png" group-title="Canais | FILMES E SERIES",Telecine Action HD
+https://live.lixe.net/hls/g6/Telecine%20Action%20UHD%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="TelecinePipoca.br" tvg-name="Telecine Pipoca" tvg-logo="https://imgur.com/cPTZMTo.png" group-title="Canais | FILMES E SERIES",Telecine Pipoca HD
 https://live.lixe.net/hls/g4/Telecine%20Pipoca%20HD%20TV/index.m3u8
